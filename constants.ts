@@ -40,27 +40,31 @@ export const SERVICES: Service[] = [
 export const PROJECTS: Project[] = [
   {
     id: 1,
-    title: 'Smart Inventory System',
-    category: 'Full Stack',
-    image: 'https://picsum.photos/800/600?random=1',
-    description: 'A custom warehouse management dashboard for a local retail business. Features real-time stock tracking, low-stock alerts, and PDF report generation.',
-    tags: ['Next.js', 'PostgreSQL', 'Prisma', 'Chart.js'],
-    link: '#',
-  },
+    title: 'DEVCRYPTO - Web3 Dashboard',
+    category: 'Web 3.0',
+    // Pastikan Anda screenshot aplikasi dan simpan gambarnya di folder public/assets
+    image: '/assets/project-1.jpg', 
+    description: 'Dashboard analitik cryptocurrency kelas institusional dengan desain Cyberpunk futuristik. Fitur mencakup data pasar real-time, grafik interaktif, manajemen portofolio terdesentralisasi (Local-First), dan simulasi swap aset.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'CoinGecko API'],
+    // Ganti dengan link Vercel Anda yang aktif
+    link: 'https://devcrypto-web3.vercel.app', 
+},
   {
     id: 2,
-    title: 'CopyGen AI (SaaS MVP)',
-    category: 'SaaS',
-    image: 'https://picsum.photos/800/600?random=2',
-    description: 'A subscription-based SaaS tool that helps marketers generate social media captions. Integrated with OpenAI API and Stripe for monthly billing.',
-    tags: ['React', 'OpenAI API', 'Stripe', 'Supabase'],
-    link: '#',
-  },
+    title: 'Lumina Market - AI Luxury E-commerce',
+    category: 'E-Commerce',
+    // Pastikan Anda mengambil screenshot aplikasi Lumina dan menyimpannya di folder assets
+    image: '/assets/project-2.jpg', 
+    description: 'A high-performance luxury e-commerce platform featuring a comprehensive Admin Dashboard with financial analytics, "Slide-to-Pay" secure checkout simulation, and AI-powered product description generation.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Google Gemini API', 'Context API'],
+    link: 'https://luminamarket-tau.vercel.app/', // Ganti dengan link repo GitHub Anda
+},
   {
     id: 3,
     title: 'UrbanSpace Real Estate',
     category: 'Full Stack',
-    image: 'https://picsum.photos/800/600?random=3',
+    // PASTIKAN ada file bernama 'project-3.jpg' di dalam folder public/assets
+    image: '/assets/project-3.jpg',
     description: 'A property listing portal with advanced filtering, map integration, and a CMS for agents to upload property details easily.',
     tags: ['React', 'Node.js', 'Mapbox GL', 'MongoDB'],
     link: '#',
@@ -69,7 +73,8 @@ export const PROJECTS: Project[] = [
     id: 4,
     title: 'TaskFlow Pro',
     category: 'SaaS',
-    image: 'https://picsum.photos/800/600?random=4',
+    // PASTIKAN ada file bernama 'project-4.jpg' di dalam folder public/assets
+    image: '/assets/project-4.jpg',
     description: 'A collaborative project management tool similar to Trello. Supports drag-and-drop task organization and team workspaces.',
     tags: ['Next.js', 'dnd-kit', 'Tailwind', 'Firebase'],
     link: '#',
@@ -78,7 +83,8 @@ export const PROJECTS: Project[] = [
     id: 5,
     title: 'Crypto Portfolio Tracker',
     category: 'Web 3.0',
-    image: 'https://picsum.photos/800/600?random=5',
+    // PASTIKAN ada file bernama 'project-5.jpg' di dalam folder public/assets
+    image: '/assets/project-5.jpg',
     description: 'A clean dashboard for tracking crypto assets across different chains. Fetches real-time price data via public APIs without requiring wallet connection.',
     tags: ['React', 'Coingecko API', 'Redux Toolkit'],
     link: '#',
@@ -87,7 +93,8 @@ export const PROJECTS: Project[] = [
     id: 6,
     title: 'Luxe Booking Engine',
     category: 'Full Stack',
-    image: 'https://picsum.photos/800/600?random=6',
+    // PASTIKAN ada file bernama 'project-6.jpg' di dalam folder public/assets
+    image: '/assets/project-6.jpg',
     description: 'An appointment booking system for a beauty salon. Handles calendar slots, email confirmations, and admin scheduling management.',
     tags: ['React', 'Express', 'Postgres', 'Nodemailer'],
     link: '#',
